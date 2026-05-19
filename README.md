@@ -78,6 +78,32 @@ Apply:
 python3 flatten_files_to_parent.py /path/to/parent --apply
 ```
 
+### `export_metadata_by_year.py`
+
+Recursively scans files and exports available filesystem metadata into one JSON file per creation year.
+
+Example output:
+
+```text
+metadata_by_year/2020.json
+metadata_by_year/2021.json
+metadata_by_year/2022.json
+```
+
+Each JSON file contains a list of dictionaries, one dictionary per file.
+
+Run:
+
+```bash
+python3 export_metadata_by_year.py /path/to/directory
+```
+
+Choose a custom output folder:
+
+```bash
+python3 export_metadata_by_year.py /path/to/directory --output /path/to/output
+```
+
 ## Collision Handling
 
 When a target filename already exists, the scripts preserve both files by adding a numeric suffix:
